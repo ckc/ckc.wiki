@@ -21,3 +21,13 @@ The VPC has the following requirements.
 
 - **Resource name:** `pract-vpc`
 - **Region**: Use the value of **Region** located to the left of these instructions
+
+
+
+
+## 2: Configuring the internet gateway
+
+The internet gateway has the following requirements.
+
+- **Resource name:** `practice-vpc`
+- **Region**: Use the value of **Region** located to the left of these instructions
