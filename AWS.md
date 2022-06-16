@@ -5,7 +5,7 @@
 
 ## Exam Prep: AWS Certified SysOps Administrator - Associate: Ex 1
 
-### Module 1: Deployment, Provisioning, and Automation
+### 1. Deployment, Provisioning, and Automation
 
 Content
 
@@ -20,3 +20,15 @@ Content
 [Task 5: Creating the EC2 instance and security group](SysOps-Task5)
 
 [Task 6: Verifying the deployment](SysOps-Task6)
+
+### 2. Monitoring, Logging, and Remediation
+
+### 3. Reliability and Business Continuity
+
+### 4. Networking and Content Delivery
+
+### 5. Security and Compliance
+
+### 6: Cost and Performance Optimization
+
+### 
