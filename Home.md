@@ -1,3 +1,3 @@
-# [Data Center](/DataCenter)
-## [Networking](/Network)
-## [Server](/Server)
+# [Data Center](DataCenter)
+## [Networking](Network)
+## [Server](Server)
