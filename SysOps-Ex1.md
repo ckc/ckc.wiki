@@ -29,5 +29,5 @@ The VPC has the following requirements.
 
 The internet gateway has the following requirements.
 
-- **Resource name:** `practice-vpc`
+- **Resource name:** `pract-vpc`
 - **Region**: Use the value of **Region** located to the left of these instructions
