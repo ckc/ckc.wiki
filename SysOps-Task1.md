@@ -19,5 +19,5 @@ Similar to the exam exercise, you will be given component names that you must us
 
 The VPC has the following requirements.
 
-- **Resource name:** `practice-vpc`
+- **Resource name:** `pract-vpc`
 - **Region**: Use the value of **Region** located to the left of these instructions
