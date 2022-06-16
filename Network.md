@@ -1,1 +1,1 @@
-RIPStaticConfig
+RIP Static Config
