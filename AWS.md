@@ -1,6 +1,11 @@
 # Certificate
 
-Exam Prep: AWS Certified SysOps Administrator - Associate: Exercise 1
+
+
+
+## Exam Prep: AWS Certified SysOps Administrator - Associate: Ex 1
+
+### Module 1: Deployment, Provisioning, and Automation
 
 Content
 
