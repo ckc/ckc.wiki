@@ -1,1 +1,1 @@
-[My Blog](https://blog.ckc.im/)
+[My Blog](https://blog.ckc.im/){:target="_blank"}
