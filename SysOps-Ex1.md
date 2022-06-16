@@ -19,7 +19,7 @@ Similar to the exam exercise, you will be given component names that you must us
 
 ---
 
-## Task 1: Creating the VPC
+## 1: Creating the VPC
 
 The VPC has the following requirements.
 
