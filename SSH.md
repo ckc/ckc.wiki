@@ -2,7 +2,7 @@
 
 `~/.ssh/config`
 
-`Host *`
-    `StrictHostKeyChecking no`
+`Host *
+    StrictHostKeyChecking no`
 
 `sudo chmod 400 ~/.ssh/config`
